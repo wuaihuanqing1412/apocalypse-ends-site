@@ -1,0 +1,11 @@
+name = "mythwoven-site"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "dist"
+
+# 免费 Cloudflare D1 数据库绑定（0 元/月，免绑信用卡）
+# 在 Cloudflare 控制台或运行 `npx wrangler d1 create mythwoven_workshop` 后，
+# 将生成的 database_id 填入下方即可启用全站社区上传与下载统计！
+[[d1_databases]]
+binding = "DB"
+database_name = "mythwoven_workshop"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

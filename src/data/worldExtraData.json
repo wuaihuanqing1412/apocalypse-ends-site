@@ -1,0 +1,1853 @@
+{
+  "advancements": [
+    {
+      "id": "all_badges_equipped",
+      "titleZh": "无尽的侵蚀",
+      "titleEn": "Endless Erosion",
+      "descZh": "十二徽记齐出，十二诅咒全逆反——侵蚀才刚刚开始",
+      "descEn": "All twelve badges equipped, all twelve curses reversed — this is not the end, only the beginning of erosion",
+      "icon": "/img/mod/item/huiji/ember_extinguishing_divine_light_sigil_of_origin.png",
+      "iconItem": "ember_extinguishing_divine_light_sigil_of_origin",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "all_lingshu_obtained",
+      "titleZh": "万灵归宗",
+      "titleEn": "Convergence of All Spirits",
+      "descZh": "集齐全部十二灵书，与世间万灵缔结圆满之契",
+      "descEn": "Collect all twelve Spirit Tomes and seal the pact with all life",
+      "icon": "/img/mod/item/ziranmofa/shenglingqiyuan.png",
+      "iconItem": "sheng_ling_qi_yuan_sigil_of_origin",
+      "frame": "challenge",
+      "parent": "shengling_origin",
+      "category": "story"
+    },
+    {
+      "id": "ascension_fraud",
+      "titleZh": "飞升骗局",
+      "titleEn": "Ascension Fraud",
+      "descZh": "到达飞升幻界，发现这一切不过是场骗局",
+      "descEn": "Reach the Ascension Illusion — all of it was a lie",
+      "icon": "/img/mod/item/ascension_totem.png",
+      "iconItem": "ascension_totem",
+      "frame": "task",
+      "parent": "godhood",
+      "category": "story"
+    },
+    {
+      "id": "benmo_terminus",
+      "titleZh": "本末终结",
+      "titleEn": "Benmo Terminus",
+      "descZh": "获得本末神环，终结这个世界的终焉侵蚀",
+      "descEn": "Obtain the Benmo Sacred Ring and end the End Decay of this world",
+      "icon": "/img/mod/item/trinket/benmo_shen_huan.png",
+      "iconItem": "benmo_shen_huan",
+      "frame": "challenge",
+      "parent": "terminus_fraud",
+      "category": "endgame"
+    },
+    {
+      "id": "bicui_shenyin",
+      "titleZh": "翠印在手",
+      "titleEn": "Verdant Seal",
+      "descZh": "获得碧翠神印",
+      "descEn": "Obtain the Verdant Divine Seal",
+      "icon": "/img/mod/item/shangjie/shenyin/bicuishenyin.png",
+      "iconItem": "bicui_shenyin",
+      "frame": "task",
+      "parent": "chaos_end",
+      "category": "story"
+    },
+    {
+      "id": "bumie_badge_equipped",
+      "titleZh": "不灭徽记在手",
+      "titleEn": "Bumie Badge",
+      "descZh": "在起源徽记内部装上不灭徽记，逆反忆痕·残忆",
+      "descEn": "Slot the Bumie Badge to reverse Curse of Remnant",
+      "icon": "/img/mod/item/huiji/bumiehuiji.png",
+      "iconItem": "bumie_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "cangbai_shenyin",
+      "titleZh": "苍白印在手",
+      "titleEn": "Pale Seal",
+      "descZh": "获得苍白神印",
+      "descEn": "Obtain the Pale Divine Seal",
+      "icon": "/img/mod/item/shangjie/shenyin/cangbaishenyin.png",
+      "iconItem": "cangbai_shenyin",
+      "frame": "task",
+      "parent": "chaos_end",
+      "category": "story"
+    },
+    {
+      "id": "canshi_badge_equipped",
+      "titleZh": "蚕食徽记在手",
+      "titleEn": "Canshi Badge",
+      "descZh": "在起源徽记内部装上蚕食徽记，逆反忆痕·饥荒",
+      "descEn": "Slot the Canshi Badge to reverse Curse of Famine",
+      "icon": "/img/mod/item/huiji/canshihuiji.png",
+      "iconItem": "canshi_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "chaos_end",
+      "titleZh": "骗局",
+      "titleEn": "The Fraud",
+      "descZh": "初次踏入混沌残界",
+      "descEn": "Set foot into the Chaos Remnant for the first time",
+      "icon": "/img/mod/item/apocalypse_process_bell.png",
+      "iconItem": "apocalypse_process_bell",
+      "frame": "task",
+      "parent": "obtain_extinction_divine_light",
+      "category": "story"
+    },
+    {
+      "id": "chenlu_ling_shu_obtained",
+      "titleZh": "晨露微晞",
+      "titleEn": "Morning Dew",
+      "descZh": "获得晨露灵书",
+      "descEn": "Obtain the Morning Dew Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/chenlulingshu.png",
+      "iconItem": "chenlu_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "cuilian_badge_equipped",
+      "titleZh": "淬炼徽记在手",
+      "titleEn": "Cuilian Badge",
+      "descZh": "在起源徽记内部装上淬炼徽记，逆反忆痕·锈蚀",
+      "descEn": "Slot the Cuilian Badge to reverse Curse of Rust",
+      "icon": "/img/mod/item/huiji/cuilianhuiji.png",
+      "iconItem": "cuilian_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "cuitai_ling_shu_obtained",
+      "titleZh": "翠苔覆石",
+      "titleEn": "Verdant Moss",
+      "descZh": "获得翠苔灵书",
+      "descEn": "Obtain the Emerald Moss Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/cuitailingshu.png",
+      "iconItem": "cuitai_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "enter_gui_chen_jing",
+      "titleZh": "归尘旧土",
+      "titleEn": "Ashen Remnant",
+      "descZh": "初次踏入归尘境维度",
+      "descEn": "Enter the Return-to-Dust dimension",
+      "icon": "/img/mod/item/ziranmofa/lingshu/guichenlingdian.png",
+      "iconItem": "guichen_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "dimensions"
+    },
+    {
+      "id": "enter_hai_hua_jing",
+      "titleZh": "花海之境",
+      "titleEn": "Realm of Blossoms",
+      "descZh": "初次踏入花海境维度",
+      "descEn": "Enter the Sea of Flowers dimension",
+      "icon": "/img/mod/item/crown_fragment.png",
+      "iconItem": "crown_fragment",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "dimensions"
+    },
+    {
+      "id": "enter_pilgrimage_pure_land",
+      "titleZh": "朝圣净土",
+      "titleEn": "Pilgrimage Pure Land",
+      "descZh": "初次踏入朝圣净土群系",
+      "descEn": "Set foot in the Pilgrimage Pure Land biome",
+      "icon": "/img/mod/block/mainworld/holy_dirt_path_side.png",
+      "iconItem": "pilgrim_grass_block",
+      "frame": "task",
+      "parent": "root",
+      "category": "story"
+    },
+    {
+      "id": "enter_shang_jie",
+      "titleZh": "云端上界",
+      "titleEn": "Celestial Upper Realm",
+      "descZh": "初次踏入上界维度",
+      "descEn": "Ascend into the Upper Realm dimension",
+      "icon": "/img/mod/item/ascended_feather.png",
+      "iconItem": "ascended_feather",
+      "frame": "goal",
+      "parent": "root",
+      "category": "dimensions"
+    },
+    {
+      "id": "fanhua_ling_shu_obtained",
+      "titleZh": "繁花似锦",
+      "titleEn": "Sea of Blossoms",
+      "descZh": "获得繁花灵书",
+      "descEn": "Obtain the Flourishing Blossom Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/fanhualingdian.png",
+      "iconItem": "fanhua_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "fengxu_ling_shu_obtained",
+      "titleZh": "风絮轻扬",
+      "titleEn": "Drifting Zephyr",
+      "descZh": "获得风絮灵书",
+      "descEn": "Obtain the Wind Floss Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/fengxulingshu.png",
+      "iconItem": "fengxu_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "fenyong_badge_equipped",
+      "titleZh": "奋勇徽记在手",
+      "titleEn": "Fenyong Badge",
+      "descZh": "在起源徽记内部装上奋勇徽记，逆反忆痕·颓弱",
+      "descEn": "Slot the Fenyong Badge to reverse Curse of Weakening",
+      "icon": "/img/mod/item/huiji/fenyonghuiji.png",
+      "iconItem": "fenyong_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "gangyi_badge_equipped",
+      "titleZh": "刚毅徽记在手",
+      "titleEn": "Gangyi Badge",
+      "descZh": "在起源徽记内部装上刚毅徽记，逆反忆痕·中伤",
+      "descEn": "Slot the Gangyi Badge to reverse Curse of Wound",
+      "icon": "/img/mod/item/huiji/gangyihuiji.png",
+      "iconItem": "gangyi_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "godhood",
+      "titleZh": "成神？",
+      "titleEn": "Godhood?",
+      "descZh": "获得飞升卷轴，以为自己能够成神",
+      "descEn": "Obtain the Ascension Scroll — you thought you could ascend?",
+      "icon": "/img/mod/item/ascension_scroll.png",
+      "iconItem": "ascension_scroll",
+      "frame": "task",
+      "parent": "chaos_end",
+      "category": "story"
+    },
+    {
+      "id": "guichen_ling_shu_obtained",
+      "titleZh": "归尘返璞",
+      "titleEn": "Return to Dust",
+      "descZh": "获得归尘灵书",
+      "descEn": "Obtain the Return-to-Dust Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/guichenlingdian.png",
+      "iconItem": "guichen_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "junguang_ling_shu_obtained",
+      "titleZh": "菌光幽明",
+      "titleEn": "Luminous Mycelium",
+      "descZh": "获得菌光灵典",
+      "descEn": "Obtain the Fungal Glow Codex",
+      "icon": "/img/mod/item/ziranmofa/lingshu/junguanglingshu.png",
+      "iconItem": "junguang_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "kill_all_five_apostles",
+      "titleZh": "五使徒陨落",
+      "titleEn": "Fall of the Five Apostles",
+      "descZh": "击败碧翠使徒、霆之使徒、血之使徒、太阳神使徒与使徒终结",
+      "descEn": "Defeat Verdant, Lightning, Blood, Sun, and Terminator Apostles",
+      "icon": "/img/mod/item/shangjie/shenyin/shenyinzobgzhang.png",
+      "iconItem": "shenyin_zongzhang",
+      "frame": "challenge",
+      "parent": "chaos_end",
+      "category": "endgame"
+    },
+    {
+      "id": "kill_broken_will",
+      "titleZh": "破碎的意志",
+      "titleEn": "Broken Will",
+      "descZh": "击败破碎意志",
+      "descEn": "Defeat Broken Will",
+      "icon": "",
+      "iconItem": "broken_will_spawn_egg",
+      "frame": "goal",
+      "parent": "root",
+      "category": "bosses"
+    },
+    {
+      "id": "kill_dream_keeper",
+      "titleZh": "梦境守望的终章",
+      "titleEn": "End of the Dreamwatch",
+      "descZh": "击败守梦者·瑟蕾娅",
+      "descEn": "Defeat Dream Keeper Cereia",
+      "icon": "/img/mod/item/dream_core_item.png",
+      "iconItem": "dream_core_item",
+      "frame": "challenge",
+      "parent": "enter_hai_hua_jing",
+      "category": "bosses"
+    },
+    {
+      "id": "kill_lunar_dragon",
+      "titleZh": "月冕坠落",
+      "titleEn": "Fall of the Lunar Crown",
+      "descZh": "击败月冕守龙·白珑",
+      "descEn": "Defeat Lunar Crown Dragon Bailong",
+      "icon": "/img/mod/item/ascendant_dragon_scale.png",
+      "iconItem": "ascendant_dragon_scale",
+      "frame": "challenge",
+      "parent": "enter_shang_jie",
+      "category": "bosses"
+    },
+    {
+      "id": "kill_pilgrim_lord",
+      "titleZh": "伪信倾覆",
+      "titleEn": "Shattered Heresy",
+      "descZh": "击败朝圣教主",
+      "descEn": "Defeat the Pilgrim Lord",
+      "icon": "",
+      "iconItem": "pilgrim_lord_spawn_egg",
+      "frame": "challenge",
+      "parent": "enter_pilgrimage_pure_land",
+      "category": "bosses"
+    },
+    {
+      "id": "kill_pilgrim_necromancer",
+      "titleZh": "亡灵圣咏的休止",
+      "titleEn": "Silence the Dirge",
+      "descZh": "击败朝圣死灵法师",
+      "descEn": "Defeat the Pilgrim Necromancer",
+      "icon": "/img/mod/item/pilgrim_necromancer_staff.png",
+      "iconItem": "pilgrim_necromancer_staff",
+      "frame": "goal",
+      "parent": "enter_pilgrimage_pure_land",
+      "category": "bosses"
+    },
+    {
+      "id": "kill_shouying",
+      "titleZh": "孽翼折断",
+      "titleEn": "Clipped Wings of Blight",
+      "descZh": "击败兽蝇",
+      "descEn": "Defeat the Beastfly",
+      "icon": "",
+      "iconItem": "shou_ying_spawn_egg",
+      "frame": "challenge",
+      "parent": "kill_broken_will",
+      "category": "bosses"
+    },
+    {
+      "id": "kill_soul_reaper",
+      "titleZh": "掠魂者",
+      "titleEn": "Soul Reaper",
+      "descZh": "击败掠魂者",
+      "descEn": "Defeat the Soul Reaper",
+      "icon": "",
+      "iconItem": "soul_reaper_spawn_egg",
+      "frame": "goal",
+      "parent": "root",
+      "category": "story"
+    },
+    {
+      "id": "mingxiang_badge_equipped",
+      "titleZh": "铭响徽记在手",
+      "titleEn": "Mingxiang Badge",
+      "descZh": "在起源徽记内部装上铭响徽记，逆反忆痕·缄默",
+      "descEn": "Slot the Mingxiang Badge to reverse Curse of Silence",
+      "icon": "/img/mod/item/huiji/mingxianghuiji.png",
+      "iconItem": "mingxiang_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "obtain_divine_fragment",
+      "titleZh": "神性残片",
+      "titleEn": "Divine Fragment",
+      "descZh": "获得神性残片",
+      "descEn": "Obtain a Divine Fragment",
+      "icon": "/img/mod/item/divine_fragment.png",
+      "iconItem": "divine_fragment",
+      "frame": "task",
+      "parent": "root",
+      "category": "story"
+    },
+    {
+      "id": "obtain_extinction_divine_light",
+      "titleZh": "破灭神光",
+      "titleEn": "Extinction Divine Light",
+      "descZh": "获得破灭神光",
+      "descEn": "Obtain Extinction Divine Light",
+      "icon": "/img/mod/item/apocalypse_amulet.png",
+      "iconItem": "extinction_divine_light",
+      "frame": "task",
+      "parent": "root",
+      "category": "story"
+    },
+    {
+      "id": "obtain_po_jie_wan_ge",
+      "titleZh": "弦动众生平等",
+      "titleEn": "Elegy of the Fallen Gods",
+      "descZh": "锻造神陨之契·破界挽歌",
+      "descEn": "Forge Godfall Covenant: World-Shattering Elegy",
+      "icon": "/img/mod/item/combat/covenant_of_the_fallen_dirge_of_the_sundered_realms.png",
+      "iconItem": "shen_yun_zhi_qi_po_jie_wan_ge",
+      "frame": "challenge",
+      "parent": "obtain_shenyin_zongzhang",
+      "category": "story"
+    },
+    {
+      "id": "obtain_shenyin_zongzhang",
+      "titleZh": "五印归一",
+      "titleEn": "Five Seals Unified",
+      "descZh": "合成神印总章",
+      "descEn": "Craft the Grand Codex of Divine Seals",
+      "icon": "/img/mod/item/shangjie/shenyin/shenyinzobgzhang.png",
+      "iconItem": "shenyin_zongzhang",
+      "frame": "challenge",
+      "parent": "chaos_end",
+      "category": "story"
+    },
+    {
+      "id": "order_collapse_banished",
+      "titleZh": "以血平息星律",
+      "titleEn": "Quieting the Astral Gear",
+      "descZh": "借助天启神龛献祭驱逐天启巨蟒，平息秩序崩塌",
+      "descEn": "Banish the Apocalypse Leviathan via sacrifice at an Apocalypse Shrine",
+      "icon": "/img/mod/block/apocalypse_shrine_base_top.png",
+      "iconItem": "apocalypse_shrine_new",
+      "frame": "challenge",
+      "parent": "order_collapse_triggered",
+      "category": "bosses"
+    },
+    {
+      "id": "order_collapse_triggered",
+      "titleZh": "秩序崩塌",
+      "titleEn": "Order Collapse",
+      "descZh": "空间稳定度失控，直面降临的天启巨蟒",
+      "descEn": "Lose spatial stability and face the descending Apocalypse Leviathan",
+      "icon": "/img/mod/block/apocalypse_shrine_base_top.png",
+      "iconItem": "apocalypse_shrine_new",
+      "frame": "goal",
+      "parent": "obtain_extinction_divine_light",
+      "category": "bosses"
+    },
+    {
+      "id": "qingya_ling_shu_obtained",
+      "titleZh": "青芽初生",
+      "titleEn": "First Sprout",
+      "descZh": "获得青芽灵书",
+      "descEn": "Obtain the Green Sprout Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/qingyalingdian.png",
+      "iconItem": "qingya_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "qiyuan_badge_equipped",
+      "titleZh": "起源徽记在手",
+      "titleEn": "Qiyuan Badge",
+      "descZh": "在起源徽记内部装上起源徽记，逆反忆痕·终焉",
+      "descEn": "Slot the Qiyuan Badge to reverse Curse of End",
+      "icon": "/img/mod/item/huiji/qiyuanhuiji.png",
+      "iconItem": "qiyuan_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "quanliu_ling_shu_obtained",
+      "titleZh": "泉流不息",
+      "titleEn": "Endless Spring",
+      "descZh": "获得泉流灵书",
+      "descEn": "Obtain the Flowing Spring Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/quanliulingshu.png",
+      "iconItem": "quanliu_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "qunshou_badge_equipped",
+      "titleZh": "群狩徽记在手",
+      "titleEn": "Qunshou Badge",
+      "descZh": "在起源徽记内部装上群狩徽记，逆反忆痕·孤独",
+      "descEn": "Slot the Qunshou Badge to reverse Curse of Solitude",
+      "icon": "/img/mod/item/huiji/qunshouhuiji.png",
+      "iconItem": "qunshou_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "root",
+      "titleZh": "神话编织者",
+      "titleEn": "Mythwoven",
+      "descZh": "踏入超越天启的旅途",
+      "descEn": "Embark on a journey beyond the apocalypse",
+      "icon": "/img/mod/item/apocalypse_fragment.png",
+      "iconItem": "apocalypse_fragment",
+      "frame": "task",
+      "parent": "",
+      "category": "story"
+    },
+    {
+      "id": "shengling_origin",
+      "titleZh": "万灵共生",
+      "titleEn": "Symbiosis of All Life",
+      "descZh": "佩戴生灵·起源，踏上与万灵共生之路",
+      "descEn": "Equip Origin of Living Beings and walk the path of symbiosis",
+      "icon": "/img/mod/item/ziranmofa/shenglingqiyuan.png",
+      "iconItem": "sheng_ling_qi_yuan_sigil_of_origin",
+      "frame": "challenge",
+      "parent": "root",
+      "category": "lingshu"
+    },
+    {
+      "id": "shengming_badge_equipped",
+      "titleZh": "生命徽记在手",
+      "titleEn": "Shengming Badge",
+      "descZh": "在起源徽记内部装上生命徽记，逆反忆痕·嗜血",
+      "descEn": "Slot the Shengming Badge to reverse Curse of Bloodthirst",
+      "icon": "/img/mod/item/huiji/shengminghuiji.png",
+      "iconItem": "shengming_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "shuangtai_ling_shu_obtained",
+      "titleZh": "霜苔凝寒",
+      "titleEn": "Rime and Lichen",
+      "descZh": "获得霜苔灵书",
+      "descEn": "Obtain the Frost Moss Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/shuangtailingshu.png",
+      "iconItem": "shuangtai_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "sigil_origin",
+      "titleZh": "欲知其真相，必承其苦难",
+      "titleEn": "To Know the Truth, Bear the Suffering",
+      "descZh": "将起源徽记戴入饰品栏，十二忆痕之咒由此降世",
+      "descEn": "Equip the Origin Sigil into a Curio slot — the twelve Curses descend",
+      "icon": "/img/mod/item/huiji/ember_extinguishing_divine_light_sigil_of_origin.png",
+      "iconItem": "ember_extinguishing_divine_light_sigil_of_origin",
+      "frame": "challenge",
+      "parent": "root",
+      "category": "endgame"
+    },
+    {
+      "id": "taiyang_shenyin",
+      "titleZh": "阳印在手",
+      "titleEn": "Sun Seal",
+      "descZh": "获得圣阳神印",
+      "descEn": "Obtain the Solar Divine Seal",
+      "icon": "/img/mod/item/shangjie/shenyin/taiyangshenyin.png",
+      "iconItem": "taiyang_shenyin",
+      "frame": "task",
+      "parent": "chaos_end",
+      "category": "story"
+    },
+    {
+      "id": "tengluo_ling_shu_obtained",
+      "titleZh": "藤络缠生",
+      "titleEn": "Entwining Vines",
+      "descZh": "获得藤络灵书",
+      "descEn": "Obtain the Vine Lattice Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/tengluolingdian.png",
+      "iconItem": "tengluo_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "terminus_fraud",
+      "titleZh": "骗局终结",
+      "titleEn": "End of the Fraud",
+      "descZh": "击杀本末起源，终结这场骗局",
+      "descEn": "Slay the Origin of Beginning and End to end the fraud",
+      "icon": "",
+      "iconItem": "ben_mo_origin_spawn_egg",
+      "frame": "challenge",
+      "parent": "ascension_fraud",
+      "category": "story"
+    },
+    {
+      "id": "xue_shenyin",
+      "titleZh": "血印在手",
+      "titleEn": "Blood Seal",
+      "descZh": "获得血色神印",
+      "descEn": "Obtain the Blood Divine Seal",
+      "icon": "/img/mod/item/shangjie/shenyin/xueshenyin.png",
+      "iconItem": "xue_shenyin",
+      "frame": "task",
+      "parent": "chaos_end",
+      "category": "story"
+    },
+    {
+      "id": "yandi_ling_shu_obtained",
+      "titleZh": "岩地厚载",
+      "titleEn": "Earthen Foundation",
+      "descZh": "获得岩地灵书",
+      "descEn": "Obtain the Stone Earth Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/yandilingshu.png",
+      "iconItem": "yandi_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "yanyang_badge_equipped",
+      "titleZh": "艳阳徽记在手",
+      "titleEn": "Yanyang Badge",
+      "descZh": "在起源徽记内部装上艳阳徽记，逆反忆痕·暗世",
+      "descEn": "Slot the Yanyang Badge to reverse Curse of Dark World",
+      "icon": "/img/mod/item/huiji/yanyanghuiji.png",
+      "iconItem": "yanyang_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "yuluo_badge_equipped",
+      "titleZh": "羽落徽记在手",
+      "titleEn": "Yuluo Badge",
+      "descZh": "在起源徽记内部装上羽落徽记，逆反忆痕·沉重",
+      "descEn": "Slot the Yuluo Badge to reverse Curse of Weight",
+      "icon": "/img/mod/item/huiji/yuluohuiji.png",
+      "iconItem": "yuluo_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "yumu_ling_shu_obtained",
+      "titleZh": "玉木成林",
+      "titleEn": "Jade Timber Grove",
+      "descZh": "获得玉木灵书",
+      "descEn": "Obtain the Jade Wood Spirit Tome",
+      "icon": "/img/mod/item/ziranmofa/lingshu/yushulingshu.png",
+      "iconItem": "yumu_ling_shu",
+      "frame": "goal",
+      "parent": "shengling_origin",
+      "category": "lingshu"
+    },
+    {
+      "id": "zhige_badge_equipped",
+      "titleZh": "止戈徽记在手",
+      "titleEn": "Zhige Badge",
+      "descZh": "在起源徽记内部装上止戈徽记，逆反忆痕·厄运",
+      "descEn": "Slot the Zhige Badge to reverse Curse of Misfortune",
+      "icon": "/img/mod/item/huiji/zhigehuiji.png",
+      "iconItem": "zhige_badge",
+      "frame": "challenge",
+      "parent": "sigil_origin",
+      "category": "insignia"
+    },
+    {
+      "id": "ziting_shenyin",
+      "titleZh": "霆印在手",
+      "titleEn": "Thunder Seal",
+      "descZh": "获得紫霆神印",
+      "descEn": "Obtain the Violet-Thunder Divine Seal",
+      "icon": "/img/mod/item/shangjie/shenyin/zitingshenyin.png",
+      "iconItem": "ziting_shenyin",
+      "frame": "task",
+      "parent": "chaos_end",
+      "category": "story"
+    }
+  ],
+  "biomes": [
+    {
+      "id": "astral_mist_hollow",
+      "zh": "星雾幽谷",
+      "en": "Astral Mist Hollow",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界浮空幽谷：星雾灵兽与空灵植被"
+    },
+    {
+      "id": "astral_tide_ocean",
+      "zh": "星潮之海",
+      "en": "Astral Tide Ocean",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界星海：深海鲸殿、世界之鲸与星潮灵兽"
+    },
+    {
+      "id": "battle_huahai_biome",
+      "zh": "花海决战域",
+      "en": "Blossom Arena",
+      "dimId": "battle_huahai",
+      "dimZh": "花海决战域",
+      "descZh": "守梦者·瑟蕾娅专属独立决战空间"
+    },
+    {
+      "id": "bicui_biome",
+      "zh": "碧翠林海",
+      "en": "Verdant Woods",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "碧翠使徒领地：碧翠祭坛、神坛、葬神塔（碧翠锁）与碧翠系信徒"
+    },
+    {
+      "id": "cang_bai_biome",
+      "zh": "苍白之境",
+      "en": "Pale Realm",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "苍白三首领领地：本末召唤台、天策祭坛、云朵祭坛与苍白怪物"
+    },
+    {
+      "id": "cloudmoss_meadow",
+      "zh": "云苔草甸",
+      "en": "Cloudmoss Meadow",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界云端草原：云兔、云鹿与浮空遗迹"
+    },
+    {
+      "id": "elven_forest",
+      "zh": "精灵古林",
+      "en": "Elven Forest",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "生灵共生系森林群系：古木怨鸣、腐芽系生态与林野灵兽"
+    },
+    {
+      "id": "gui_chen_jing_biome",
+      "zh": "归尘荒境",
+      "en": "Dust Return Wastes",
+      "dimId": "gui_chen_jing",
+      "dimZh": "归尘境",
+      "descZh": "归尘境核心群系：枯骨灰烬、归尘城门与凋零遗迹"
+    },
+    {
+      "id": "guichen_plain",
+      "zh": "归尘平原",
+      "en": "Dust Return Plains",
+      "dimId": "gui_chen_jing",
+      "dimZh": "归尘境",
+      "descZh": "归尘境开阔荒原：岩浆酒馆与风化枯骨生态"
+    },
+    {
+      "id": "hua_hai_flat_biome",
+      "zh": "花海原野",
+      "en": "Blossom Sea Plains",
+      "dimId": "hai_hua_jing",
+      "dimZh": "花海境",
+      "descZh": "花海境常驻群系：繁花城邦、酒馆、花店、钟楼与和平生态"
+    },
+    {
+      "id": "lanternfern_wood",
+      "zh": "灯蕨秘林",
+      "en": "Lanternfern Wood",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界荧光蕨林：灯灵与巨型灯蕨结构"
+    },
+    {
+      "id": "mistbell_vale",
+      "zh": "雾铃山谷",
+      "en": "Mistbell Vale",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界樱铃灵狐栖息地：雾铃群与樱铃庭院"
+    },
+    {
+      "id": "moonconch_strand",
+      "zh": "月螺海岸",
+      "en": "Moonconch Strand",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界月螺浅滩：月螺螺旋结构与月鳐"
+    },
+    {
+      "id": "moonstep_gardens",
+      "zh": "月阶花园",
+      "en": "Moonstep Gardens",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界月阶观星台与月冕龙宫周边群系"
+    },
+    {
+      "id": "pale_crystal_peaks",
+      "zh": "苍晶雪峰",
+      "en": "Pale Crystal Peaks",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界高寒苍白晶峰：苍白独石与晶角羊"
+    },
+    {
+      "id": "petalfall_orchard",
+      "zh": "落瓣果园",
+      "en": "Petalfall Orchard",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界繁花果林：落瓣长廊与花瓣狐"
+    },
+    {
+      "id": "pilgrimage_pure_land",
+      "zh": "朝圣净土",
+      "en": "Pilgrimage Pure Land",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "朝圣系核心群系：教堂、庭院、哨塔、祭坛与水下终焉守卫、进修女巫、末尽爬行者"
+    },
+    {
+      "id": "rainlotus_fen",
+      "zh": "雨莲泽地",
+      "en": "Rainlotus Fen",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界湿泽莲池：雨莲盆地与莲蛙"
+    },
+    {
+      "id": "sheng_yang_biome",
+      "zh": "升阳圣域",
+      "en": "Rising Sun Domain",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "太阳神使徒领地：升阳圣所、祭坛与太阳葬神塔（圣阳锁）"
+    },
+    {
+      "id": "silkwind_downs",
+      "zh": "丝风丘陵",
+      "en": "Silkwind Downs",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界微风高原：丝风拱门与以太鹤"
+    },
+    {
+      "id": "starfall_grove",
+      "zh": "星落树林",
+      "en": "Starfall Grove",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界星辉密林：双曜星台与星光蛾"
+    },
+    {
+      "id": "sunlit_aether_plateau",
+      "zh": "曜光以太高原",
+      "en": "Sunlit Aether Plateau",
+      "dimId": "shang_jie",
+      "dimZh": "上界",
+      "descZh": "上界金辉高地：典藏书库、曜光拱门与圣殿"
+    },
+    {
+      "id": "xue_se_biome",
+      "zh": "血色荒原",
+      "en": "Blood Wastes",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "血之使徒领地：血色圣所、祭坛与血色葬神塔（血色锁）"
+    },
+    {
+      "id": "zi_ting_biome",
+      "zh": "紫霆雷域",
+      "en": "Violet Thunder Realm",
+      "dimId": "overworld",
+      "dimZh": "主世界",
+      "descZh": "霆之使徒领地：紫霆神印、召唤台与紫霆葬神塔（紫霆锁）"
+    }
+  ],
+  "extraStructures": [
+    {
+      "id": "deep_sea_palace",
+      "zh": "深海鲸殿",
+      "en": "Deep Sea Palace",
+      "region": {
+        "zh": "上界 · 星潮之海",
+        "en": "上界 · 星潮之海"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "世界之鲸盘踞的星海神殿，击败获取星潮圣装材料",
+        "en": "世界之鲸盘踞的星海神殿，击败获取星潮圣装材料"
+      }
+    },
+    {
+      "id": "elder_crown",
+      "zh": "古树冠殿",
+      "en": "Elder Crown",
+      "region": {
+        "zh": "主世界 / 林野",
+        "en": "主世界 / 林野"
+      },
+      "kind": {
+        "zh": "林野遗迹",
+        "en": "林野遗迹"
+      },
+      "lore": {
+        "zh": "古老巨树树冠交织而成的自然秘殿",
+        "en": "古老巨树树冠交织而成的自然秘殿"
+      }
+    },
+    {
+      "id": "frost_shrine",
+      "zh": "寒原冰苔神殿",
+      "en": "Frost Moss Shrine",
+      "region": {
+        "zh": "主世界 · 雪原",
+        "en": "主世界 · 雪原"
+      },
+      "kind": {
+        "zh": "首领神殿",
+        "en": "首领神殿"
+      },
+      "lore": {
+        "zh": "寒原冰苔守卫盘踞的极寒遗迹，产出冰霜核心与霜苔灵书材料",
+        "en": "寒原冰苔守卫盘踞的极寒遗迹，产出冰霜核心与霜苔灵书材料"
+      }
+    },
+    {
+      "id": "gemini_observatory",
+      "zh": "双曜星台",
+      "en": "Twin Nova Observatory",
+      "region": {
+        "zh": "上界 · 星落树林",
+        "en": "上界 · 星落树林"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "双曜星猫栖居的星象观测台，产出双曜星仪刃与双曜星装",
+        "en": "双曜星猫栖居的星象观测台，产出双曜星仪刃与双曜星装"
+      }
+    },
+    {
+      "id": "glm_scriptorium",
+      "zh": "五印书院",
+      "en": "Five-Seal Scriptorium",
+      "region": {
+        "zh": "上界",
+        "en": "上界"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "五印灵狐修行的符篆书院，产出五印天书权杖与五印法装",
+        "en": "五印灵狐修行的符篆书院，产出五印天书权杖与五印法装"
+      }
+    },
+    {
+      "id": "grok_caldera",
+      "zh": "烬翼熔口",
+      "en": "Cinderwing Caldera",
+      "region": {
+        "zh": "上界",
+        "en": "上界"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "烬翼魔兽盘踞的炽炎裂口，产出烬翼裂冕巨剑与烬翼魔装",
+        "en": "烬翼魔兽盘踞的炽炎裂口，产出烬翼裂冕巨剑与烬翼魔装"
+      }
+    },
+    {
+      "id": "guichen_gate",
+      "zh": "归尘境城门",
+      "en": "Dust Return Gate",
+      "region": {
+        "zh": "归尘境",
+        "en": "归尘境"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "矗立在灰烬荒原上的巨型石质城门，归尘境标志性遗迹",
+        "en": "矗立在灰烬荒原上的巨型石质城门，归尘境标志性遗迹"
+      }
+    },
+    {
+      "id": "guichen_yanjiangjiuguan",
+      "zh": "归尘岩浆酒馆",
+      "en": "Dust Magma Tavern",
+      "region": {
+        "zh": "归尘境",
+        "en": "归尘境"
+      },
+      "kind": {
+        "zh": "遗迹",
+        "en": "遗迹"
+      },
+      "lore": {
+        "zh": "半埋于灰烬与熔岩中的废弃酒馆，内有探索箱与怪物",
+        "en": "半埋于灰烬与熔岩中的废弃酒馆，内有探索箱与怪物"
+      }
+    },
+    {
+      "id": "gumuyiji",
+      "zh": "古木遗迹",
+      "en": "Ancient Wood Ruins",
+      "region": {
+        "zh": "主世界 · 精灵古林",
+        "en": "主世界 · 精灵古林"
+      },
+      "kind": {
+        "zh": "首领遗迹",
+        "en": "首领遗迹"
+      },
+      "lore": {
+        "zh": "古木怨鸣及其腐芽眷属盘踞的枯林古迹",
+        "en": "古木怨鸣及其腐芽眷属盘踞的枯林古迹"
+      }
+    },
+    {
+      "id": "huahai_chengmen",
+      "zh": "花海正城门",
+      "en": "Blossom Main Gate",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "城防",
+        "en": "城防"
+      },
+      "lore": {
+        "zh": "花海城邦的迎宾拱形石门",
+        "en": "花海城邦的迎宾拱形石门"
+      }
+    },
+    {
+      "id": "huahai_chengmen2",
+      "zh": "花海侧城门",
+      "en": "Blossom Side Gate",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "城防",
+        "en": "城防"
+      },
+      "lore": {
+        "zh": "花海城邦外墙的次级通行城门",
+        "en": "花海城邦外墙的次级通行城门"
+      }
+    },
+    {
+      "id": "huahai_chengqiangtalou",
+      "zh": "花海城墙塔楼",
+      "en": "Blossom Wall Tower",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "城防",
+        "en": "城防"
+      },
+      "lore": {
+        "zh": "守望花海边界的城墙箭塔",
+        "en": "守望花海边界的城墙箭塔"
+      }
+    },
+    {
+      "id": "huahai_dajiuguan",
+      "zh": "花海大酒馆",
+      "en": "Blossom Grand Tavern",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "建筑",
+        "en": "建筑"
+      },
+      "lore": {
+        "zh": "冒险者在花海境休整补给的双层大酒馆",
+        "en": "冒险者在花海境休整补给的双层大酒馆"
+      }
+    },
+    {
+      "id": "huahai_fangzi",
+      "zh": "花海民居",
+      "en": "Blossom House",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "民居",
+        "en": "民居"
+      },
+      "lore": {
+        "zh": "点缀花箱的经典花海民居",
+        "en": "点缀花箱的经典花海民居"
+      }
+    },
+    {
+      "id": "huahai_fengche",
+      "zh": "花海风车",
+      "en": "Blossom Windmill",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "在微风中缓缓转动的花海大风车",
+        "en": "在微风中缓缓转动的花海大风车"
+      }
+    },
+    {
+      "id": "huahai_gouji",
+      "zh": "花海遗构",
+      "en": "Blossom Relic",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "遗迹",
+        "en": "遗迹"
+      },
+      "lore": {
+        "zh": "花海境荒野中散落的古老石构遗迹",
+        "en": "花海境荒野中散落的古老石构遗迹"
+      }
+    },
+    {
+      "id": "huahai_haohuafangzi",
+      "zh": "花海豪华宅邸",
+      "en": "Blossom Manor",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "民居",
+        "en": "民居"
+      },
+      "lore": {
+        "zh": "雕梁画栋的花海大型庄园",
+        "en": "雕梁画栋的花海大型庄园"
+      }
+    },
+    {
+      "id": "huahai_huadian",
+      "zh": "花海花店",
+      "en": "Blossom Florist",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "建筑",
+        "en": "建筑"
+      },
+      "lore": {
+        "zh": "收集原版花朵与花之梦核原料的好去处",
+        "en": "收集原版花朵与花之梦核原料的好去处"
+      }
+    },
+    {
+      "id": "huahai_jiuguan",
+      "zh": "花海酒馆",
+      "en": "Blossom Tavern",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "建筑",
+        "en": "建筑"
+      },
+      "lore": {
+        "zh": "花海街角温馨的木石小酒馆",
+        "en": "花海街角温馨的木石小酒馆"
+      }
+    },
+    {
+      "id": "huahai_keaifangzi",
+      "zh": "花海精致小屋",
+      "en": "Cozy Blossom Cottage",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "民居",
+        "en": "民居"
+      },
+      "lore": {
+        "zh": "小巧别致的花田木屋",
+        "en": "小巧别致的花田木屋"
+      }
+    },
+    {
+      "id": "huahai_kuangchang",
+      "zh": "花海矿场",
+      "en": "Blossom Quarry",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "设施",
+        "en": "设施"
+      },
+      "lore": {
+        "zh": "花海境石材与矿石开采点",
+        "en": "花海境石材与矿石开采点"
+      }
+    },
+    {
+      "id": "huahai_lingshijiuguan",
+      "zh": "花海灵石酒馆",
+      "en": "Blossom Spirit Tavern",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "建筑",
+        "en": "建筑"
+      },
+      "lore": {
+        "zh": "以灵石装点的特色花海旅店",
+        "en": "以灵石装点的特色花海旅店"
+      }
+    },
+    {
+      "id": "huahai_penquan",
+      "zh": "花海喷泉",
+      "en": "Blossom Fountain",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "城镇广场中心的清泉雕像池",
+        "en": "城镇广场中心的清泉雕像池"
+      }
+    },
+    {
+      "id": "huahai_posuichaguan",
+      "zh": "花海破碎茶馆",
+      "en": "Broken Blossom Teahouse",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "废墟",
+        "en": "废墟"
+      },
+      "lore": {
+        "zh": "见证过旧日动荡的残破茶亭",
+        "en": "见证过旧日动荡的残破茶亭"
+      }
+    },
+    {
+      "id": "huahai_village",
+      "zh": "花海城镇",
+      "en": "Blossom Sea Town",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "城邦",
+        "en": "城邦"
+      },
+      "lore": {
+        "zh": "花海境大型集落，汇聚花店、酒馆、钟楼与城防塔楼",
+        "en": "花海境大型集落，汇聚花店、酒馆、钟楼与城防塔楼"
+      }
+    },
+    {
+      "id": "huahai_xiaofangzi",
+      "zh": "花海小房",
+      "en": "Small Blossom Cabin",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "民居",
+        "en": "民居"
+      },
+      "lore": {
+        "zh": "简洁朴素的旅人落脚小屋",
+        "en": "简洁朴素的旅人落脚小屋"
+      }
+    },
+    {
+      "id": "huahai_xiaofeilou",
+      "zh": "花海小飞楼",
+      "en": "Blossom Pavilion",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "建筑",
+        "en": "建筑"
+      },
+      "lore": {
+        "zh": "飞檐翘角的花海观景阁楼",
+        "en": "飞檐翘角的花海观景阁楼"
+      }
+    },
+    {
+      "id": "huahai_xiaotalou",
+      "zh": "花海小塔楼",
+      "en": "Blossom Watchtower",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "塔楼",
+        "en": "塔楼"
+      },
+      "lore": {
+        "zh": "用于眺望远方花海的石塔",
+        "en": "用于眺望远方花海的石塔"
+      }
+    },
+    {
+      "id": "huahai_xiaoxingjiaotang",
+      "zh": "花海小教堂",
+      "en": "Blossom Chapel",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "教堂",
+        "en": "教堂"
+      },
+      "lore": {
+        "zh": "散落在花田间的小巧祈祷礼拜堂",
+        "en": "散落在花田间的小巧祈祷礼拜堂"
+      }
+    },
+    {
+      "id": "huahai_xiaoxingyingzhai",
+      "zh": "花海小型营寨",
+      "en": "Blossom Outpost",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "营地",
+        "en": "营地"
+      },
+      "lore": {
+        "zh": "花海荒野中的前哨扎营地",
+        "en": "花海荒野中的前哨扎营地"
+      }
+    },
+    {
+      "id": "huahai_yangzhichang",
+      "zh": "花海养殖场",
+      "en": "Blossom Ranch",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "设施",
+        "en": "设施"
+      },
+      "lore": {
+        "zh": "花海居民饲养动物的栅栏牧场",
+        "en": "花海居民饲养动物的栅栏牧场"
+      }
+    },
+    {
+      "id": "huahai_zhonglou",
+      "zh": "花海钟楼",
+      "en": "Blossom Bell Tower",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "俯瞰整片花海的高耸报时钟楼",
+        "en": "俯瞰整片花海的高耸报时钟楼"
+      }
+    },
+    {
+      "id": "huahai_zhongxingchengbao",
+      "zh": "花海中兴城堡",
+      "en": "Blossom Citadel",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "城堡",
+        "en": "城堡"
+      },
+      "lore": {
+        "zh": "花海境核心石砌城堡，气势雄伟",
+        "en": "花海境核心石砌城堡，气势雄伟"
+      }
+    },
+    {
+      "id": "huahai_zhongxingjiaotang",
+      "zh": "花海大教堂",
+      "en": "Blossom Cathedral",
+      "region": {
+        "zh": "花海境",
+        "en": "花海境"
+      },
+      "kind": {
+        "zh": "教堂",
+        "en": "教堂"
+      },
+      "lore": {
+        "zh": "花海城邦中央的彩窗圣殿",
+        "en": "花海城邦中央的彩窗圣殿"
+      }
+    },
+    {
+      "id": "jungle_hall",
+      "zh": "丛林藤殿",
+      "en": "Jungle Vine Hall",
+      "region": {
+        "zh": "主世界 · 丛林",
+        "en": "主世界 · 丛林"
+      },
+      "kind": {
+        "zh": "生态遗迹",
+        "en": "生态遗迹"
+      },
+      "lore": {
+        "zh": "盘满绞络藤蔓的丛林古神殿，产出藤络灵书材料",
+        "en": "盘满绞络藤蔓的丛林古神殿，产出藤络灵书材料"
+      }
+    },
+    {
+      "id": "lantern_treefern",
+      "zh": "巨型灯蕨",
+      "en": "Giant Lantern Treefern",
+      "region": {
+        "zh": "上界 · 灯蕨秘林",
+        "en": "上界 · 灯蕨秘林"
+      },
+      "kind": {
+        "zh": "生态地标",
+        "en": "生态地标"
+      },
+      "lore": {
+        "zh": "散发幽光的巨型灯蕨生态结构",
+        "en": "散发幽光的巨型灯蕨生态结构"
+      }
+    },
+    {
+      "id": "lunar_palace",
+      "zh": "月冕龙宫",
+      "en": "Lunar Dragon Palace",
+      "region": {
+        "zh": "上界 · 月阶花园",
+        "en": "上界 · 月阶花园"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "月冕守龙·白珑镇守的月辉宫殿，击败获取月冕龙装材料",
+        "en": "月冕守龙·白珑镇守的月辉宫殿，击败获取月冕龙装材料"
+      }
+    },
+    {
+      "id": "mistbell_cluster",
+      "zh": "雾铃花簇",
+      "en": "Mistbell Cluster",
+      "region": {
+        "zh": "上界 · 雾铃山谷",
+        "en": "上界 · 雾铃山谷"
+      },
+      "kind": {
+        "zh": "生态地标",
+        "en": "生态地标"
+      },
+      "lore": {
+        "zh": "随风轻鸣的雾铃花群落",
+        "en": "随风轻鸣的雾铃花群落"
+      }
+    },
+    {
+      "id": "moonconch_spiral",
+      "zh": "月螺螺旋",
+      "en": "Moonconch Spiral",
+      "region": {
+        "zh": "上界 · 月螺海岸",
+        "en": "上界 · 月螺海岸"
+      },
+      "kind": {
+        "zh": "生态地标",
+        "en": "生态地标"
+      },
+      "lore": {
+        "zh": "月螺海岸自然生成的螺旋螺壳遗迹",
+        "en": "月螺海岸自然生成的螺旋螺壳遗迹"
+      }
+    },
+    {
+      "id": "moonstep_observatory",
+      "zh": "月阶观星台",
+      "en": "Moonstep Observatory",
+      "region": {
+        "zh": "上界 · 月阶花园",
+        "en": "上界 · 月阶花园"
+      },
+      "kind": {
+        "zh": "遗迹",
+        "en": "遗迹"
+      },
+      "lore": {
+        "zh": "用于观测双星轨迹的石砌高台",
+        "en": "用于观测双星轨迹的石砌高台"
+      }
+    },
+    {
+      "id": "muse_bellgarden",
+      "zh": "樱铃庭院",
+      "en": "Sakura Bellgarden",
+      "region": {
+        "zh": "上界 · 雾铃山谷",
+        "en": "上界 · 雾铃山谷"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "樱铃灵狐守护的静谧花庭，产出樱铃竖琴与樱铃礼装",
+        "en": "樱铃灵狐守护的静谧花庭，产出樱铃竖琴与樱铃礼装"
+      }
+    },
+    {
+      "id": "mushroom_fortress",
+      "zh": "菌光堡垒",
+      "en": "Glowshroom Fortress",
+      "region": {
+        "zh": "主世界",
+        "en": "主世界"
+      },
+      "kind": {
+        "zh": "生态遗迹",
+        "en": "生态遗迹"
+      },
+      "lore": {
+        "zh": "萤蕈菌丝侵染的古老石堡，产出菌光灵书材料",
+        "en": "萤蕈菌丝侵染的古老石堡，产出菌光灵书材料"
+      }
+    },
+    {
+      "id": "petalfall_walk",
+      "zh": "落瓣长廊",
+      "en": "Petalfall Walk",
+      "region": {
+        "zh": "上界 · 落瓣果园",
+        "en": "上界 · 落瓣果园"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "花瓣纷飞的上界柱廊步道",
+        "en": "花瓣纷飞的上界柱廊步道"
+      }
+    },
+    {
+      "id": "qiaomuguwu",
+      "zh": "乔木古屋",
+      "en": "Arbor Cabin",
+      "region": {
+        "zh": "主世界 · 森林",
+        "en": "主世界 · 森林"
+      },
+      "kind": {
+        "zh": "小屋",
+        "en": "小屋"
+      },
+      "lore": {
+        "zh": "隐于林间的古老木屋，藏有早期探索补给",
+        "en": "隐于林间的古老木屋，藏有早期探索补给"
+      }
+    },
+    {
+      "id": "rainlotus_basin",
+      "zh": "雨莲盆地",
+      "en": "Rainlotus Basin",
+      "region": {
+        "zh": "上界 · 雨莲泽地",
+        "en": "上界 · 雨莲泽地"
+      },
+      "kind": {
+        "zh": "生态地标",
+        "en": "生态地标"
+      },
+      "lore": {
+        "zh": "盛开巨型雨莲的云端水泽盆地",
+        "en": "盛开巨型雨莲的云端水泽盆地"
+      }
+    },
+    {
+      "id": "shandianjitan",
+      "zh": "闪电祭坛",
+      "en": "Lightning Altar",
+      "region": {
+        "zh": "主世界 · 紫霆雷域",
+        "en": "主世界 · 紫霆雷域"
+      },
+      "kind": {
+        "zh": "祭坛",
+        "en": "祭坛"
+      },
+      "lore": {
+        "zh": "引雷入地的紫霆系露天石坛",
+        "en": "引雷入地的紫霆系露天石坛"
+      }
+    },
+    {
+      "id": "silent_ruins",
+      "zh": "静默废墟",
+      "en": "Silent Ruins",
+      "region": {
+        "zh": "主世界",
+        "en": "主世界"
+      },
+      "kind": {
+        "zh": "遗迹",
+        "en": "遗迹"
+      },
+      "lore": {
+        "zh": "被古老静默之力封存的残破石墟",
+        "en": "被古老静默之力封存的残破石墟"
+      }
+    },
+    {
+      "id": "silkwind_arch",
+      "zh": "丝风拱门",
+      "en": "Silkwind Arch",
+      "region": {
+        "zh": "上界 · 丝风丘陵",
+        "en": "上界 · 丝风丘陵"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "贯通高原清风的洁白双拱",
+        "en": "贯通高原清风的洁白双拱"
+      }
+    },
+    {
+      "id": "sky_archive",
+      "zh": "典藏书库",
+      "en": "Sky Archive",
+      "region": {
+        "zh": "上界 · 曜光高原",
+        "en": "上界 · 曜光高原"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "典藏巨蟹·小克守护的云端藏书殿，产出典藏套与书蟹巨钳",
+        "en": "典藏巨蟹·小克守护的云端藏书殿，产出典藏套与书蟹巨钳"
+      }
+    },
+    {
+      "id": "upper_aether_spire",
+      "zh": "上界以太尖塔",
+      "en": "Upper Aether Spire",
+      "region": {
+        "zh": "上界",
+        "en": "上界"
+      },
+      "kind": {
+        "zh": "浮空遗迹",
+        "en": "浮空遗迹"
+      },
+      "lore": {
+        "zh": "直插星穹的浮空以太高塔，内藏上界补给与战利品",
+        "en": "直插星穹的浮空以太高塔，内藏上界补给与战利品"
+      }
+    },
+    {
+      "id": "upper_cloud_pavilion",
+      "zh": "云端亭阁",
+      "en": "Upper Cloud Pavilion",
+      "region": {
+        "zh": "上界",
+        "en": "上界"
+      },
+      "kind": {
+        "zh": "浮空遗迹",
+        "en": "浮空遗迹"
+      },
+      "lore": {
+        "zh": "悬浮于云海之上的雅致观景亭阁",
+        "en": "悬浮于云海之上的雅致观景亭阁"
+      }
+    },
+    {
+      "id": "upper_pale_monolith",
+      "zh": "上界苍白独石",
+      "en": "Upper Pale Monolith",
+      "region": {
+        "zh": "上界 · 苍晶雪峰",
+        "en": "上界 · 苍晶雪峰"
+      },
+      "kind": {
+        "zh": "遗迹",
+        "en": "遗迹"
+      },
+      "lore": {
+        "zh": "矗立在雪峰之巅的巨型苍白铭文石碑",
+        "en": "矗立在雪峰之巅的巨型苍白铭文石碑"
+      }
+    },
+    {
+      "id": "upper_sky_sanctum",
+      "zh": "穹顶圣所",
+      "en": "Upper Sky Sanctum",
+      "region": {
+        "zh": "上界",
+        "en": "上界"
+      },
+      "kind": {
+        "zh": "圣所",
+        "en": "圣所"
+      },
+      "lore": {
+        "zh": "上界高空核心圣殿遗迹",
+        "en": "上界高空核心圣殿遗迹"
+      }
+    },
+    {
+      "id": "upper_sunlit_arch",
+      "zh": "曜光拱门",
+      "en": "Upper Sunlit Arch",
+      "region": {
+        "zh": "上界 · 曜光高原",
+        "en": "上界 · 曜光高原"
+      },
+      "kind": {
+        "zh": "地标",
+        "en": "地标"
+      },
+      "lore": {
+        "zh": "沐浴在金辉中的巨型上界石拱",
+        "en": "沐浴在金辉中的巨型上界石拱"
+      }
+    },
+    {
+      "id": "vibe_maple_shrine",
+      "zh": "丹枫狐社",
+      "en": "Maplefire Shrine",
+      "region": {
+        "zh": "上界",
+        "en": "上界"
+      },
+      "kind": {
+        "zh": "Boss 圣殿",
+        "en": "Boss 圣殿"
+      },
+      "lore": {
+        "zh": "枫火灵狐栖息的红叶神社，产出丹枫狐火扇与丹枫狐装",
+        "en": "枫火灵狐栖息的红叶神社，产出丹枫狐火扇与丹枫狐装"
+      }
+    },
+    {
+      "id": "wangcheng",
+      "zh": "陨落王城",
+      "en": "Fallen Royal Citadel",
+      "region": {
+        "zh": "主世界",
+        "en": "主世界"
+      },
+      "kind": {
+        "zh": "巨型城塞",
+        "en": "巨型城塞"
+      },
+      "lore": {
+        "zh": "气势恢宏的古老王城遗迹，深藏高阶战利品与强敌",
+        "en": "气势恢宏的古老王城遗迹，深藏高阶战利品与强敌"
+      }
+    },
+    {
+      "id": "zhuohui_altar",
+      "zh": "浊秽水灵祭坛",
+      "en": "Turbid Water Altar",
+      "region": {
+        "zh": "主世界 · 水域",
+        "en": "主世界 · 水域"
+      },
+      "kind": {
+        "zh": "首领祭坛",
+        "en": "首领祭坛"
+      },
+      "lore": {
+        "zh": "浊秽水灵盘踞的浸水祭坛，产出流泉灵书与生灵材料",
+        "en": "浊秽水灵盘踞的浸水祭坛，产出流泉灵书与生灵材料"
+      }
+    }
+  ]
+}

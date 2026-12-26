@@ -1,0 +1,49 @@
+{
+  "texture_name": "blood_thorn",
+  "base_texture": {
+    "file": "blood_thorn.png",
+    "format": "TGA_32bit",
+    "resolution": "128x128",
+    "base_color_rgb": [120, 20, 30],
+    "gradient_top_rgb": [150, 30, 40],
+    "gradient_bottom_rgb": [80, 10, 20],
+    "alpha_channel": {
+      "tip_alpha": 0.7,
+      "body_alpha": 1.0
+    },
+    "uv_mapping": {
+      "stem": [0.0, 0.0, 0.5, 1.0],
+      "spikes": [0.5, 0.0, 1.0, 1.0]
+    }
+  },
+  "pbr_texture": {
+    "file": "blood_thorn_mer.png",
+    "channels": {
+      "metalness": {
+        "channel": "red",
+        "argument": {"value": 0.0}
+      },
+      "roughness": {
+        "channel": "green",
+        "value": 0.8
+      },
+      "emissive": {
+        "channel": "blue",
+        "tip_value": 1.0,
+        "body_value": 0.0
+      }
+    }
+  },
+  "normal_texture": {
+    "file": "blood_thorn_n.png",
+    "base_normal_rgb": [128, 128, 255],
+    "raised_detail_rgb": [150, 150, 255],
+    "depressed_detail_rgb": [100, 100, 255]
+  },
+  "rendering": {
+    "render_type": "entityTranslucentCull",
+    "light_level": 15,
+    "filtering": "bilinear_hq",
+    "anti_aliasing": true
+  }
+}

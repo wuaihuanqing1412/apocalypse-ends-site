@@ -1,0 +1,1929 @@
+{
+  "rituals": [
+    {
+      "key": "verdant_poison",
+      "zh": "苍翠剧毒法晶",
+      "en": "Verdant Poison Crystal",
+      "resultId": "verdant_poison_crystal",
+      "resultIcon": "mods/verdant_poison_crystal.png",
+      "mana": 15,
+      "cooldown": 20,
+      "descZh": "释放苍翠剧毒弹，命中使目标中毒并持续掉血。",
+      "descEn": "Fires a verdant poison bolt that poisons the target over time.",
+      "ingredients": [
+        {
+          "zh": "橡树叶",
+          "en": "oak_leaves",
+          "id": "oak_leaves",
+          "vanilla": true,
+          "icon": "vanilla/oak_leaves.png"
+        },
+        {
+          "zh": "橡树叶",
+          "en": "oak_leaves",
+          "id": "oak_leaves",
+          "vanilla": true,
+          "icon": "vanilla/oak_leaves.png"
+        },
+        {
+          "zh": "橡树叶",
+          "en": "oak_leaves",
+          "id": "oak_leaves",
+          "vanilla": true,
+          "icon": "vanilla/oak_leaves.png"
+        },
+        {
+          "zh": "橡树叶",
+          "en": "oak_leaves",
+          "id": "oak_leaves",
+          "vanilla": true,
+          "icon": "vanilla/oak_leaves.png"
+        },
+        {
+          "zh": "蜘蛛眼",
+          "en": "spider_eye",
+          "id": "spider_eye",
+          "vanilla": true,
+          "icon": "vanilla/spider_eye.png"
+        },
+        {
+          "zh": "蜘蛛眼",
+          "en": "spider_eye",
+          "id": "spider_eye",
+          "vanilla": true,
+          "icon": "vanilla/spider_eye.png"
+        },
+        {
+          "zh": "发酵蛛眼",
+          "en": "fermented_spider_eye",
+          "id": "fermented_spider_eye",
+          "vanilla": true,
+          "icon": "vanilla/fermented_spider_eye.png"
+        },
+        {
+          "zh": "发酵蛛眼",
+          "en": "fermented_spider_eye",
+          "id": "fermented_spider_eye",
+          "vanilla": true,
+          "icon": "vanilla/fermented_spider_eye.png"
+        }
+      ]
+    },
+    {
+      "key": "sun_damned",
+      "zh": "太阳咒怨法晶",
+      "en": "Sun Damned Crystal",
+      "resultId": "sun_damned_crystal",
+      "resultIcon": "mods/sun_damned_crystal.png",
+      "mana": 20,
+      "cooldown": 20,
+      "descZh": "召唤太阳咒怨灵追踪目标并引爆。",
+      "descEn": "Summons a sun-damned wraith that tracks and detonates on the target.",
+      "ingredients": [
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "TNT",
+          "en": "tnt",
+          "id": "tnt",
+          "vanilla": true,
+          "icon": "vanilla/tnt.png"
+        },
+        {
+          "zh": "凋灵骷髅头颅",
+          "en": "wither_skeleton_skull",
+          "id": "wither_skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/wither_skeleton_skull.png"
+        }
+      ]
+    },
+    {
+      "key": "sun_strike",
+      "zh": "升阳神罚法晶",
+      "en": "Sun Strike Crystal",
+      "resultId": "sun_strike_crystal",
+      "resultIcon": "mods/sun_strike_crystal.png",
+      "mana": 18,
+      "cooldown": 20,
+      "descZh": "在目标位置降下升阳神罚光柱。",
+      "descEn": "Calls down a Rising Sun judgment pillar at the target.",
+      "ingredients": [
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "石英块",
+          "en": "quartz_block",
+          "id": "quartz_block",
+          "vanilla": true,
+          "icon": "vanilla/quartz_block.png"
+        },
+        {
+          "zh": "石英块",
+          "en": "quartz_block",
+          "id": "quartz_block",
+          "vanilla": true,
+          "icon": "vanilla/quartz_block.png"
+        },
+        {
+          "zh": "三叉戟",
+          "en": "trident",
+          "id": "trident",
+          "vanilla": true,
+          "icon": "vanilla/trident.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        }
+      ]
+    },
+    {
+      "key": "fire_trap",
+      "zh": "爆裂陷阱法晶",
+      "en": "Explosive Trap Crystal",
+      "resultId": "trap_crystal",
+      "resultIcon": "mods/trap_crystal.png",
+      "mana": 10,
+      "cooldown": 20,
+      "descZh": "在目标脚下布置爆裂陷阱，靠近即引爆。",
+      "descEn": "Places an explosive trap under the target that detonates on approach.",
+      "ingredients": [
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "石英块",
+          "en": "quartz_block",
+          "id": "quartz_block",
+          "vanilla": true,
+          "icon": "vanilla/quartz_block.png"
+        },
+        {
+          "zh": "石英块",
+          "en": "quartz_block",
+          "id": "quartz_block",
+          "vanilla": true,
+          "icon": "vanilla/quartz_block.png"
+        },
+        {
+          "zh": "TNT",
+          "en": "tnt",
+          "id": "tnt",
+          "vanilla": true,
+          "icon": "vanilla/tnt.png"
+        },
+        {
+          "zh": "火药",
+          "en": "gunpowder",
+          "id": "gunpowder",
+          "vanilla": true,
+          "icon": "vanilla/gunpowder.png"
+        },
+        {
+          "zh": "烈焰棒",
+          "en": "blaze_rod",
+          "id": "blaze_rod",
+          "vanilla": true,
+          "icon": "vanilla/blaze_rod.png"
+        },
+        {
+          "zh": "烈焰棒",
+          "en": "blaze_rod",
+          "id": "blaze_rod",
+          "vanilla": true,
+          "icon": "vanilla/blaze_rod.png"
+        }
+      ]
+    },
+    {
+      "key": "sun_orb",
+      "zh": "升阳结界法晶",
+      "en": "Sun Orb Crystal",
+      "resultId": "sun_orb_crystal",
+      "resultIcon": "mods/sun_orb_crystal.png",
+      "mana": 40,
+      "cooldown": 120,
+      "descZh": "展开升阳结界光球，拦截弹射物。",
+      "descEn": "Raises a Rising Sun barrier orb that intercepts projectiles.",
+      "ingredients": [
+        {
+          "zh": "金块",
+          "en": "gold_block",
+          "id": "gold_block",
+          "vanilla": true,
+          "icon": "vanilla/gold_block.png"
+        },
+        {
+          "zh": "金块",
+          "en": "gold_block",
+          "id": "gold_block",
+          "vanilla": true,
+          "icon": "vanilla/gold_block.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "TNT",
+          "en": "tnt",
+          "id": "tnt",
+          "vanilla": true,
+          "icon": "vanilla/tnt.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        },
+        {
+          "zh": "烈焰棒",
+          "en": "blaze_rod",
+          "id": "blaze_rod",
+          "vanilla": true,
+          "icon": "vanilla/blaze_rod.png"
+        },
+        {
+          "zh": "烈焰棒",
+          "en": "blaze_rod",
+          "id": "blaze_rod",
+          "vanilla": true,
+          "icon": "vanilla/blaze_rod.png"
+        }
+      ]
+    },
+    {
+      "key": "blood_flame",
+      "zh": "血焰之术法晶",
+      "en": "Blood Flame Crystal",
+      "resultId": "blood_flame_crystal",
+      "resultIcon": "mods/blood_flame_crystal.png",
+      "mana": 27,
+      "cooldown": 80,
+      "descZh": "释放血焰，点燃目标并吸取生命。",
+      "descEn": "Releases blood flame that ignites and drains life from the target.",
+      "ingredients": [
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "骷髅头颅",
+          "en": "skeleton_skull",
+          "id": "skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/skeleton_skull.png"
+        },
+        {
+          "zh": "骷髅头颅",
+          "en": "skeleton_skull",
+          "id": "skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/skeleton_skull.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        }
+      ]
+    },
+    {
+      "key": "blood_dun_shu",
+      "zh": "血遁之术法晶",
+      "en": "Blood Escape Crystal",
+      "resultId": "blood_dun_shu_crystal",
+      "resultIcon": "mods/blood_dun_shu_crystal.png",
+      "mana": 20,
+      "cooldown": 20,
+      "descZh": "以血为引短距离遁行。",
+      "descEn": "Blinks a short distance through blood.",
+      "ingredients": [
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "骷髅头颅",
+          "en": "skeleton_skull",
+          "id": "skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/skeleton_skull.png"
+        },
+        {
+          "zh": "骷髅头颅",
+          "en": "skeleton_skull",
+          "id": "skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/skeleton_skull.png"
+        },
+        {
+          "zh": "凋灵骷髅头颅",
+          "en": "wither_skeleton_skull",
+          "id": "wither_skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/wither_skeleton_skull.png"
+        },
+        {
+          "zh": "凋灵骷髅头颅",
+          "en": "wither_skeleton_skull",
+          "id": "wither_skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/wither_skeleton_skull.png"
+        }
+      ]
+    },
+    {
+      "key": "straight_lightning",
+      "zh": "直线闪电法晶",
+      "en": "Straight Lightning Crystal",
+      "resultId": "straight_lightning_crystal",
+      "resultIcon": "mods/straight_lightning_crystal.png",
+      "mana": 12,
+      "cooldown": 20,
+      "descZh": "沿视线方向释放一道直线闪电。",
+      "descEn": "Fires a straight line of lightning along your line of sight.",
+      "ingredients": [
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "弓",
+          "en": "bow",
+          "id": "bow",
+          "vanilla": true,
+          "icon": "vanilla/bow.png"
+        },
+        {
+          "zh": "弓",
+          "en": "bow",
+          "id": "bow",
+          "vanilla": true,
+          "icon": "vanilla/bow.png"
+        },
+        {
+          "zh": "三叉戟",
+          "en": "trident",
+          "id": "trident",
+          "vanilla": true,
+          "icon": "vanilla/trident.png"
+        },
+        {
+          "zh": "铜块",
+          "en": "copper_block",
+          "id": "copper_block",
+          "vanilla": true,
+          "icon": "vanilla/copper_block.png"
+        },
+        {
+          "zh": "铜块",
+          "en": "copper_block",
+          "id": "copper_block",
+          "vanilla": true,
+          "icon": "vanilla/copper_block.png"
+        },
+        {
+          "zh": "铜块",
+          "en": "copper_block",
+          "id": "copper_block",
+          "vanilla": true,
+          "icon": "vanilla/copper_block.png"
+        }
+      ]
+    },
+    {
+      "key": "eight_direction_lightning",
+      "zh": "八方闪电法晶",
+      "en": "Eight-Direction Lightning Crystal",
+      "resultId": "eight_direction_lightning_crystal",
+      "resultIcon": "mods/eight_direction_lightning_crystal.png",
+      "mana": 20,
+      "cooldown": 20,
+      "descZh": "以自身为中心向八方放电。",
+      "descEn": "Discharges lightning in eight directions around you.",
+      "ingredients": [
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "弓",
+          "en": "bow",
+          "id": "bow",
+          "vanilla": true,
+          "icon": "vanilla/bow.png"
+        },
+        {
+          "zh": "弓",
+          "en": "bow",
+          "id": "bow",
+          "vanilla": true,
+          "icon": "vanilla/bow.png"
+        },
+        {
+          "zh": "三叉戟",
+          "en": "trident",
+          "id": "trident",
+          "vanilla": true,
+          "icon": "vanilla/trident.png"
+        },
+        {
+          "zh": "铜块",
+          "en": "copper_block",
+          "id": "copper_block",
+          "vanilla": true,
+          "icon": "vanilla/copper_block.png"
+        }
+      ]
+    },
+    {
+      "key": "flight",
+      "zh": "低阶飞行法晶",
+      "en": "Low-Tier Flight Crystal",
+      "resultId": "flight_crystal",
+      "resultIcon": "mods/flight_crystal.png",
+      "mana": 0,
+      "cooldown": 0,
+      "descZh": "低阶飞行，持续消耗起源之源。",
+      "descEn": "Low-tier flight that drains Source continuously.",
+      "ingredients": [
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "白色羊毛",
+          "en": "white_wool",
+          "id": "white_wool",
+          "vanilla": true,
+          "icon": "vanilla/white_wool.png"
+        },
+        {
+          "zh": "白色羊毛",
+          "en": "white_wool",
+          "id": "white_wool",
+          "vanilla": true,
+          "icon": "vanilla/white_wool.png"
+        },
+        {
+          "zh": "线",
+          "en": "string",
+          "id": "string",
+          "vanilla": true,
+          "icon": "vanilla/string.png"
+        },
+        {
+          "zh": "线",
+          "en": "string",
+          "id": "string",
+          "vanilla": true,
+          "icon": "vanilla/string.png"
+        }
+      ]
+    },
+    {
+      "key": "advanced_flight",
+      "zh": "高阶飞行法晶",
+      "en": "Advanced Flight Crystal",
+      "resultId": "advanced_flight_crystal",
+      "resultIcon": "mods/advanced_flight_crystal.png",
+      "mana": 0,
+      "cooldown": 0,
+      "descZh": "高阶飞行，速度更快、耗能更高。",
+      "descEn": "High-tier flight with greater speed and drain.",
+      "ingredients": [
+        {
+          "zh": "飞升之羽",
+          "en": "Ascended Feather",
+          "id": "ascended_feather",
+          "icon": "mods/ascended_feather.png"
+        },
+        {
+          "zh": "飞升之羽",
+          "en": "Ascended Feather",
+          "id": "ascended_feather",
+          "icon": "mods/ascended_feather.png"
+        },
+        {
+          "zh": "飞升之羽",
+          "en": "Ascended Feather",
+          "id": "ascended_feather",
+          "icon": "mods/ascended_feather.png"
+        },
+        {
+          "zh": "飞升之羽",
+          "en": "Ascended Feather",
+          "id": "ascended_feather",
+          "icon": "mods/ascended_feather.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "低阶飞行法晶",
+          "en": "Low-Tier Flight Crystal",
+          "id": "flight_crystal",
+          "icon": "mods/flight_crystal.png"
+        },
+        {
+          "zh": "低阶飞行法晶",
+          "en": "Low-Tier Flight Crystal",
+          "id": "flight_crystal",
+          "icon": "mods/flight_crystal.png"
+        }
+      ]
+    },
+    {
+      "key": "growth",
+      "zh": "生长法晶",
+      "en": "Growth Crystal",
+      "resultId": "growth_crystal",
+      "resultIcon": "mods/growth_crystal.png",
+      "mana": 11,
+      "cooldown": 20,
+      "descZh": "催熟周围的作物与植物。",
+      "descEn": "Accelerates growth of nearby crops and plants.",
+      "ingredients": [
+        {
+          "zh": "骨粉",
+          "en": "bone_meal",
+          "id": "bone_meal",
+          "vanilla": true,
+          "icon": "vanilla/bone_meal.png"
+        },
+        {
+          "zh": "骨粉",
+          "en": "bone_meal",
+          "id": "bone_meal",
+          "vanilla": true,
+          "icon": "vanilla/bone_meal.png"
+        },
+        {
+          "zh": "骨粉",
+          "en": "bone_meal",
+          "id": "bone_meal",
+          "vanilla": true,
+          "icon": "vanilla/bone_meal.png"
+        },
+        {
+          "zh": "骨粉",
+          "en": "bone_meal",
+          "id": "bone_meal",
+          "vanilla": true,
+          "icon": "vanilla/bone_meal.png"
+        },
+        {
+          "zh": "骨块",
+          "en": "bone_block",
+          "id": "bone_block",
+          "vanilla": true,
+          "icon": "vanilla/bone_block.png"
+        },
+        {
+          "zh": "骨块",
+          "en": "bone_block",
+          "id": "bone_block",
+          "vanilla": true,
+          "icon": "vanilla/bone_block.png"
+        },
+        {
+          "zh": "小麦种子",
+          "en": "wheat_seeds",
+          "id": "wheat_seeds",
+          "vanilla": true,
+          "icon": "vanilla/wheat_seeds.png"
+        },
+        {
+          "zh": "小麦种子",
+          "en": "wheat_seeds",
+          "id": "wheat_seeds",
+          "vanilla": true,
+          "icon": "vanilla/wheat_seeds.png"
+        }
+      ]
+    },
+    {
+      "key": "swap",
+      "zh": "换位法晶",
+      "en": "Swap Crystal",
+      "resultId": "swap_crystal",
+      "resultIcon": "mods/swap_crystal.png",
+      "mana": 15,
+      "cooldown": 0,
+      "descZh": "与目标交换位置。",
+      "descEn": "Swaps positions with the target.",
+      "ingredients": [
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "终途之眼",
+          "en": "End Eye",
+          "id": "ender_eye",
+          "icon": "mods/ender_eye.png"
+        }
+      ]
+    },
+    {
+      "key": "power_war",
+      "zh": "力战争法晶",
+      "en": "Power War Crystal",
+      "resultId": "power_war_crystal",
+      "resultIcon": "mods/power_war_crystal.png",
+      "mana": 20,
+      "cooldown": 20,
+      "descZh": "进入力战争状态，强化战斗能力。",
+      "descEn": "Enters a power-war state that boosts combat.",
+      "ingredients": [
+        {
+          "zh": "铁剑",
+          "en": "iron_sword",
+          "id": "iron_sword",
+          "vanilla": true,
+          "icon": "vanilla/iron_sword.png"
+        },
+        {
+          "zh": "铁剑",
+          "en": "iron_sword",
+          "id": "iron_sword",
+          "vanilla": true,
+          "icon": "vanilla/iron_sword.png"
+        },
+        {
+          "zh": "铁剑",
+          "en": "iron_sword",
+          "id": "iron_sword",
+          "vanilla": true,
+          "icon": "vanilla/iron_sword.png"
+        },
+        {
+          "zh": "铁剑",
+          "en": "iron_sword",
+          "id": "iron_sword",
+          "vanilla": true,
+          "icon": "vanilla/iron_sword.png"
+        },
+        {
+          "zh": "兔子脚",
+          "en": "rabbit_foot",
+          "id": "rabbit_foot",
+          "vanilla": true,
+          "icon": "vanilla/rabbit_foot.png"
+        },
+        {
+          "zh": "兔子脚",
+          "en": "rabbit_foot",
+          "id": "rabbit_foot",
+          "vanilla": true,
+          "icon": "vanilla/rabbit_foot.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "zh": "生命法晶",
+      "en": "Life Crystal",
+      "resultId": "life_crystal",
+      "resultIcon": "mods/life_crystal.png",
+      "mana": 30,
+      "cooldown": 120,
+      "descZh": "回复自身生命。",
+      "descEn": "Restores your health.",
+      "ingredients": [
+        {
+          "zh": "金苹果",
+          "en": "golden_apple",
+          "id": "golden_apple",
+          "vanilla": true,
+          "icon": "vanilla/golden_apple.png"
+        },
+        {
+          "zh": "金苹果",
+          "en": "golden_apple",
+          "id": "golden_apple",
+          "vanilla": true,
+          "icon": "vanilla/golden_apple.png"
+        },
+        {
+          "zh": "金苹果",
+          "en": "golden_apple",
+          "id": "golden_apple",
+          "vanilla": true,
+          "icon": "vanilla/golden_apple.png"
+        },
+        {
+          "zh": "金苹果",
+          "en": "golden_apple",
+          "id": "golden_apple",
+          "vanilla": true,
+          "icon": "vanilla/golden_apple.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "钻石胸甲",
+          "en": "diamond_chestplate",
+          "id": "diamond_chestplate",
+          "vanilla": true,
+          "icon": "vanilla/diamond_chestplate.png"
+        },
+        {
+          "zh": "钻石胸甲",
+          "en": "diamond_chestplate",
+          "id": "diamond_chestplate",
+          "vanilla": true,
+          "icon": "vanilla/diamond_chestplate.png"
+        }
+      ]
+    },
+    {
+      "key": "truesight",
+      "zh": "透视法晶",
+      "en": "Truesight Crystal",
+      "resultId": "truesight_crystal",
+      "resultIcon": "mods/truesight_crystal.png",
+      "mana": 30,
+      "cooldown": 120,
+      "descZh": "获得透视，显示周围矿物与实体。",
+      "descEn": "Grants truesight, revealing nearby ores and entities.",
+      "ingredients": [
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "金胡萝卜",
+          "en": "golden_carrot",
+          "id": "golden_carrot",
+          "vanilla": true,
+          "icon": "vanilla/golden_carrot.png"
+        },
+        {
+          "zh": "金胡萝卜",
+          "en": "golden_carrot",
+          "id": "golden_carrot",
+          "vanilla": true,
+          "icon": "vanilla/golden_carrot.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        }
+      ]
+    },
+    {
+      "key": "servant",
+      "zh": "仆从法晶",
+      "en": "Servant Crystal",
+      "resultId": "servant_crystal",
+      "resultIcon": "mods/servant_crystal.png",
+      "mana": 25,
+      "cooldown": 60,
+      "descZh": "召唤仆从为你作战。",
+      "descEn": "Summons servants to fight for you.",
+      "ingredients": [
+        {
+          "zh": "钻石剑",
+          "en": "diamond_sword",
+          "id": "diamond_sword",
+          "vanilla": true,
+          "icon": "vanilla/diamond_sword.png"
+        },
+        {
+          "zh": "钻石剑",
+          "en": "diamond_sword",
+          "id": "diamond_sword",
+          "vanilla": true,
+          "icon": "vanilla/diamond_sword.png"
+        },
+        {
+          "zh": "钻石剑",
+          "en": "diamond_sword",
+          "id": "diamond_sword",
+          "vanilla": true,
+          "icon": "vanilla/diamond_sword.png"
+        },
+        {
+          "zh": "蘑菇煲",
+          "en": "mushroom_stew",
+          "id": "mushroom_stew",
+          "vanilla": true,
+          "icon": "vanilla/mushroom_stew.png"
+        },
+        {
+          "zh": "蘑菇煲",
+          "en": "mushroom_stew",
+          "id": "mushroom_stew",
+          "vanilla": true,
+          "icon": "vanilla/mushroom_stew.png"
+        },
+        {
+          "zh": "蘑菇煲",
+          "en": "mushroom_stew",
+          "id": "mushroom_stew",
+          "vanilla": true,
+          "icon": "vanilla/mushroom_stew.png"
+        },
+        {
+          "zh": "迷之炖菜",
+          "en": "suspicious_stew",
+          "id": "suspicious_stew",
+          "vanilla": true,
+          "icon": "vanilla/suspicious_stew.png"
+        },
+        {
+          "zh": "迷之炖菜",
+          "en": "suspicious_stew",
+          "id": "suspicious_stew",
+          "vanilla": true,
+          "icon": "vanilla/suspicious_stew.png"
+        }
+      ]
+    },
+    {
+      "key": "time_stop",
+      "zh": "时停法晶",
+      "en": "Time Stop Crystal",
+      "resultId": "time_stop_crystal",
+      "resultIcon": "mods/time_stop_crystal.png",
+      "mana": 50,
+      "cooldown": 600,
+      "descZh": "暂停周围时间。",
+      "descEn": "Stops time around you.",
+      "ingredients": [
+        {
+          "zh": "时钟",
+          "en": "clock",
+          "id": "clock",
+          "vanilla": true,
+          "icon": "vanilla/clock.png"
+        },
+        {
+          "zh": "时钟",
+          "en": "clock",
+          "id": "clock",
+          "vanilla": true,
+          "icon": "vanilla/clock.png"
+        },
+        {
+          "zh": "钟",
+          "en": "bell",
+          "id": "bell",
+          "vanilla": true,
+          "icon": "vanilla/bell.png"
+        },
+        {
+          "zh": "钟",
+          "en": "bell",
+          "id": "bell",
+          "vanilla": true,
+          "icon": "vanilla/bell.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "下界之星",
+          "en": "nether_star",
+          "id": "nether_star",
+          "vanilla": true,
+          "icon": "vanilla/nether_star.png"
+        },
+        {
+          "zh": "下界之星",
+          "en": "nether_star",
+          "id": "nether_star",
+          "vanilla": true,
+          "icon": "vanilla/nether_star.png"
+        }
+      ]
+    },
+    {
+      "key": "sun_tornado",
+      "zh": "升阳龙卷法晶",
+      "en": "Sun Tornado Crystal",
+      "resultId": "sun_tornado_crystal",
+      "resultIcon": "mods/sun_tornado_crystal.png",
+      "mana": 20,
+      "cooldown": 60,
+      "descZh": "召唤升阳火焰龙卷。",
+      "descEn": "Summons a Rising Sun fire tornado.",
+      "ingredients": [
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        }
+      ]
+    },
+    {
+      "key": "sun_pillar",
+      "zh": "升阳石柱法晶",
+      "en": "Sun Pillar Crystal",
+      "resultId": "sun_pillar_crystal",
+      "resultIcon": "mods/sun_pillar_crystal.png",
+      "mana": 60,
+      "cooldown": 100,
+      "descZh": "生成升阳石柱封锁区域。",
+      "descEn": "Raises Rising Sun stone pillars to block an area.",
+      "ingredients": [
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "荧石",
+          "en": "glowstone",
+          "id": "glowstone",
+          "vanilla": true,
+          "icon": "vanilla/glowstone.png"
+        },
+        {
+          "zh": "黑曜石",
+          "en": "obsidian",
+          "id": "obsidian",
+          "vanilla": true,
+          "icon": "vanilla/obsidian.png"
+        },
+        {
+          "zh": "黑曜石",
+          "en": "obsidian",
+          "id": "obsidian",
+          "vanilla": true,
+          "icon": "vanilla/obsidian.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "盾牌",
+          "en": "shield",
+          "id": "shield",
+          "vanilla": true,
+          "icon": "vanilla/shield.png"
+        },
+        {
+          "zh": "盾牌",
+          "en": "shield",
+          "id": "shield",
+          "vanilla": true,
+          "icon": "vanilla/shield.png"
+        }
+      ]
+    },
+    {
+      "key": "fire_pillar",
+      "zh": "升阳火柱法晶",
+      "en": "Fire Pillar Crystal",
+      "resultId": "fire_pillar_crystal",
+      "resultIcon": "mods/fire_pillar_crystal.png",
+      "mana": 40,
+      "cooldown": 100,
+      "descZh": "生成升阳火柱灼烧敌人。",
+      "descEn": "Raises a Rising Sun fire pillar that scorches enemies.",
+      "ingredients": [
+        {
+          "zh": "下界砖",
+          "en": "nether_brick",
+          "id": "nether_brick",
+          "vanilla": true,
+          "icon": "vanilla/nether_brick.png"
+        },
+        {
+          "zh": "下界砖",
+          "en": "nether_brick",
+          "id": "nether_brick",
+          "vanilla": true,
+          "icon": "vanilla/nether_brick.png"
+        },
+        {
+          "zh": "黑曜石",
+          "en": "obsidian",
+          "id": "obsidian",
+          "vanilla": true,
+          "icon": "vanilla/obsidian.png"
+        },
+        {
+          "zh": "黑曜石",
+          "en": "obsidian",
+          "id": "obsidian",
+          "vanilla": true,
+          "icon": "vanilla/obsidian.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "熔岩桶",
+          "en": "lava_bucket",
+          "id": "lava_bucket",
+          "vanilla": true,
+          "icon": "vanilla/lava_bucket.png"
+        },
+        {
+          "zh": "熔岩桶",
+          "en": "lava_bucket",
+          "id": "lava_bucket",
+          "vanilla": true,
+          "icon": "vanilla/lava_bucket.png"
+        }
+      ]
+    },
+    {
+      "key": "arrow_storm",
+      "zh": "万箭法晶",
+      "en": "Arrow Storm Crystal",
+      "resultId": "arrow_storm_crystal",
+      "resultIcon": "mods/arrow_storm_crystal.png",
+      "mana": 40,
+      "cooldown": 100,
+      "descZh": "召来万箭齐发的箭雨。",
+      "descEn": "Calls down a storm of arrows.",
+      "ingredients": [
+        {
+          "zh": "弓",
+          "en": "bow",
+          "id": "bow",
+          "vanilla": true,
+          "icon": "vanilla/bow.png"
+        },
+        {
+          "zh": "弓",
+          "en": "bow",
+          "id": "bow",
+          "vanilla": true,
+          "icon": "vanilla/bow.png"
+        },
+        {
+          "zh": "箭",
+          "en": "arrow",
+          "id": "arrow",
+          "vanilla": true,
+          "icon": "vanilla/arrow.png"
+        },
+        {
+          "zh": "箭",
+          "en": "arrow",
+          "id": "arrow",
+          "vanilla": true,
+          "icon": "vanilla/arrow.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "熔岩桶",
+          "en": "lava_bucket",
+          "id": "lava_bucket",
+          "vanilla": true,
+          "icon": "vanilla/lava_bucket.png"
+        },
+        {
+          "zh": "熔岩桶",
+          "en": "lava_bucket",
+          "id": "lava_bucket",
+          "vanilla": true,
+          "icon": "vanilla/lava_bucket.png"
+        }
+      ]
+    },
+    {
+      "key": "fire_rain",
+      "zh": "火之雨法晶",
+      "en": "Fire Rain Crystal",
+      "resultId": "fire_rain_crystal",
+      "resultIcon": "mods/fire_rain_crystal.png",
+      "mana": 40,
+      "cooldown": 80,
+      "descZh": "降下火之雨覆盖区域。",
+      "descEn": "Rains fire over an area.",
+      "ingredients": [
+        {
+          "zh": "烈焰棒",
+          "en": "blaze_rod",
+          "id": "blaze_rod",
+          "vanilla": true,
+          "icon": "vanilla/blaze_rod.png"
+        },
+        {
+          "zh": "烈焰棒",
+          "en": "blaze_rod",
+          "id": "blaze_rod",
+          "vanilla": true,
+          "icon": "vanilla/blaze_rod.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        },
+        {
+          "zh": "火焰弹",
+          "en": "fire_charge",
+          "id": "fire_charge",
+          "vanilla": true,
+          "icon": "vanilla/fire_charge.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "烈焰粉",
+          "en": "blaze_powder",
+          "id": "blaze_powder",
+          "vanilla": true,
+          "icon": "vanilla/blaze_powder.png"
+        },
+        {
+          "zh": "熔岩桶",
+          "en": "lava_bucket",
+          "id": "lava_bucket",
+          "vanilla": true,
+          "icon": "vanilla/lava_bucket.png"
+        },
+        {
+          "zh": "熔岩桶",
+          "en": "lava_bucket",
+          "id": "lava_bucket",
+          "vanilla": true,
+          "icon": "vanilla/lava_bucket.png"
+        }
+      ]
+    },
+    {
+      "key": "blood_pillar",
+      "zh": "血柱法晶",
+      "en": "Blood Pillar Crystal",
+      "resultId": "blood_pillar_crystal",
+      "resultIcon": "mods/blood_pillar_crystal.png",
+      "mana": 40,
+      "cooldown": 100,
+      "descZh": "升起血柱冲击周围目标。",
+      "descEn": "Erupts a blood pillar that strikes nearby targets.",
+      "ingredients": [
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "红石块",
+          "en": "redstone_block",
+          "id": "redstone_block",
+          "vanilla": true,
+          "icon": "vanilla/redstone_block.png"
+        },
+        {
+          "zh": "骷髅头颅",
+          "en": "skeleton_skull",
+          "id": "skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/skeleton_skull.png"
+        },
+        {
+          "zh": "骷髅头颅",
+          "en": "skeleton_skull",
+          "id": "skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/skeleton_skull.png"
+        },
+        {
+          "zh": "盾牌",
+          "en": "shield",
+          "id": "shield",
+          "vanilla": true,
+          "icon": "vanilla/shield.png"
+        },
+        {
+          "zh": "盾牌",
+          "en": "shield",
+          "id": "shield",
+          "vanilla": true,
+          "icon": "vanilla/shield.png"
+        },
+        {
+          "zh": "凋灵骷髅头颅",
+          "en": "wither_skeleton_skull",
+          "id": "wither_skeleton_skull",
+          "vanilla": true,
+          "icon": "vanilla/wither_skeleton_skull.png"
+        },
+        {
+          "zh": "僵尸头颅",
+          "en": "zombie_head",
+          "id": "zombie_head",
+          "vanilla": true,
+          "icon": "vanilla/zombie_head.png"
+        }
+      ]
+    },
+    {
+      "key": "lightning_pillar",
+      "zh": "雷柱法晶",
+      "en": "Lightning Pillar Crystal",
+      "resultId": "lightning_pillar_crystal",
+      "resultIcon": "mods/lightning_pillar_crystal.png",
+      "mana": 40,
+      "cooldown": 100,
+      "descZh": "降下雷柱持续电击。",
+      "descEn": "Calls down a lightning pillar that keeps shocking.",
+      "ingredients": [
+        {
+          "zh": "铜块",
+          "en": "copper_block",
+          "id": "copper_block",
+          "vanilla": true,
+          "icon": "vanilla/copper_block.png"
+        },
+        {
+          "zh": "铜块",
+          "en": "copper_block",
+          "id": "copper_block",
+          "vanilla": true,
+          "icon": "vanilla/copper_block.png"
+        },
+        {
+          "zh": "盾牌",
+          "en": "shield",
+          "id": "shield",
+          "vanilla": true,
+          "icon": "vanilla/shield.png"
+        },
+        {
+          "zh": "盾牌",
+          "en": "shield",
+          "id": "shield",
+          "vanilla": true,
+          "icon": "vanilla/shield.png"
+        },
+        {
+          "zh": "三叉戟",
+          "en": "trident",
+          "id": "trident",
+          "vanilla": true,
+          "icon": "vanilla/trident.png"
+        },
+        {
+          "zh": "三叉戟",
+          "en": "trident",
+          "id": "trident",
+          "vanilla": true,
+          "icon": "vanilla/trident.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        },
+        {
+          "zh": "避雷针",
+          "en": "lightning_rod",
+          "id": "lightning_rod",
+          "vanilla": true,
+          "icon": "vanilla/lightning_rod.png"
+        }
+      ]
+    },
+    {
+      "key": "attract",
+      "zh": "吸附法晶",
+      "en": "Attract Crystal",
+      "resultId": "attract_crystal",
+      "resultIcon": "mods/attract_crystal.png",
+      "mana": 35,
+      "cooldown": 80,
+      "descZh": "把周围物品与实体吸附过来。",
+      "descEn": "Pulls nearby items and entities toward you.",
+      "ingredients": [
+        {
+          "zh": "发射器",
+          "en": "dispenser",
+          "id": "dispenser",
+          "vanilla": true,
+          "icon": "vanilla/dispenser.png"
+        },
+        {
+          "zh": "发射器",
+          "en": "dispenser",
+          "id": "dispenser",
+          "vanilla": true,
+          "icon": "vanilla/dispenser.png"
+        },
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影珍珠",
+          "en": "ender_pearl",
+          "id": "ender_pearl",
+          "vanilla": true,
+          "icon": "vanilla/ender_pearl.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        },
+        {
+          "zh": "羽毛",
+          "en": "feather",
+          "id": "feather",
+          "vanilla": true,
+          "icon": "vanilla/feather.png"
+        }
+      ]
+    },
+    {
+      "key": "mining",
+      "zh": "挖矿法晶",
+      "en": "Mining Crystal",
+      "resultId": "mining_crystal",
+      "resultIcon": "mods/mining_crystal.png",
+      "mana": 35,
+      "cooldown": 60,
+      "descZh": "范围挖掘前方方块。",
+      "descEn": "Mines blocks in an area ahead of you.",
+      "ingredients": [
+        {
+          "zh": "发射器",
+          "en": "dispenser",
+          "id": "dispenser",
+          "vanilla": true,
+          "icon": "vanilla/dispenser.png"
+        },
+        {
+          "zh": "发射器",
+          "en": "dispenser",
+          "id": "dispenser",
+          "vanilla": true,
+          "icon": "vanilla/dispenser.png"
+        },
+        {
+          "zh": "钻石镐",
+          "en": "diamond_pickaxe",
+          "id": "diamond_pickaxe",
+          "vanilla": true,
+          "icon": "vanilla/diamond_pickaxe.png"
+        },
+        {
+          "zh": "钻石镐",
+          "en": "diamond_pickaxe",
+          "id": "diamond_pickaxe",
+          "vanilla": true,
+          "icon": "vanilla/diamond_pickaxe.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "末影之眼",
+          "en": "ender_eye",
+          "id": "ender_eye",
+          "vanilla": true,
+          "icon": "vanilla/ender_eye.png"
+        },
+        {
+          "zh": "金块",
+          "en": "gold_block",
+          "id": "gold_block",
+          "vanilla": true,
+          "icon": "vanilla/gold_block.png"
+        },
+        {
+          "zh": "金块",
+          "en": "gold_block",
+          "id": "gold_block",
+          "vanilla": true,
+          "icon": "vanilla/gold_block.png"
+        }
+      ]
+    },
+    {
+      "key": "void_kill",
+      "zh": "归墟法晶",
+      "en": "Void Crystal",
+      "resultId": "void_crystal",
+      "resultIcon": "mods/void_crystal.png",
+      "mana": 0,
+      "cooldown": 0,
+      "descZh": "把目标放逐进归墟。",
+      "descEn": "Banishes the target into the void.",
+      "ingredients": [
+        {
+          "zh": "下界之星",
+          "en": "nether_star",
+          "id": "nether_star",
+          "vanilla": true,
+          "icon": "vanilla/nether_star.png"
+        },
+        {
+          "zh": "下界之星",
+          "en": "nether_star",
+          "id": "nether_star",
+          "vanilla": true,
+          "icon": "vanilla/nether_star.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "不死图腾",
+          "en": "totem_of_undying",
+          "id": "totem_of_undying",
+          "vanilla": true,
+          "icon": "vanilla/totem_of_undying.png"
+        },
+        {
+          "zh": "下界合金块",
+          "en": "netherite_block",
+          "id": "netherite_block",
+          "vanilla": true,
+          "icon": "vanilla/netherite_block.png"
+        },
+        {
+          "zh": "下界合金块",
+          "en": "netherite_block",
+          "id": "netherite_block",
+          "vanilla": true,
+          "icon": "vanilla/netherite_block.png"
+        },
+        {
+          "zh": "附魔之瓶",
+          "en": "experience_bottle",
+          "id": "experience_bottle",
+          "vanilla": true,
+          "icon": "vanilla/experience_bottle.png"
+        },
+        {
+          "zh": "附魔之瓶",
+          "en": "experience_bottle",
+          "id": "experience_bottle",
+          "vanilla": true,
+          "icon": "vanilla/experience_bottle.png"
+        }
+      ]
+    }
+  ]
+}

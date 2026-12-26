@@ -1,0 +1,11 @@
+node_modules/
+dist/
+shots/
+.DS_Store
+*.log
+.vite/
+
+.workshop/
+.wrangler/
+.dev.vars*
+.env*

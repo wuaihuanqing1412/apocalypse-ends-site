@@ -1,0 +1,89 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unknown",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "group7",
+					"pivot": [0, 12, 0],
+					"cubes": [
+						{"origin": [-6, 15, -6], "size": [12, 3, 12], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "group5",
+					"parent": "group7",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{"origin": [-3, 5, -2], "size": [6, 2, 5], "uv": [0, 46]},
+						{"origin": [-5, 7, -4], "size": [10, 8, 9], "uv": [0, 15]}
+					]
+				},
+				{
+					"name": "group3",
+					"parent": "group5",
+					"pivot": [-4, 11, -4],
+					"cubes": [
+						{"origin": [-5, 7, -5], "size": [5, 8, 1], "uv": [48, 0]}
+					]
+				},
+				{
+					"name": "group4",
+					"parent": "group5",
+					"pivot": [4, 11, -4],
+					"cubes": [
+						{"origin": [0, 7, -5], "size": [5, 8, 1], "uv": [22, 49]}
+					]
+				},
+				{
+					"name": "group",
+					"parent": "group5",
+					"pivot": [-1, 9, -17],
+					"cubes": [
+						{"origin": [-3, 8, -16.999], "size": [6, 6, 6], "uv": [38, 15]}
+					]
+				},
+				{
+					"name": "group2",
+					"parent": "group",
+					"pivot": [3, 13, -11],
+					"cubes": [
+						{"origin": [-2.5, 8.5, -18.999], "size": [5, 5, 8], "uv": [32, 32]}
+					]
+				},
+				{
+					"name": "group8",
+					"parent": "group5",
+					"pivot": [-6, 11, 0],
+					"cubes": [
+						{"origin": [-14, 11, -2], "size": [9, 0, 4], "uv": [38, 27]}
+					]
+				},
+				{
+					"name": "group9",
+					"parent": "group5",
+					"pivot": [5, 11, 0],
+					"cubes": [
+						{"origin": [5, 11, -2], "size": [9, 0, 4], "uv": [32, 45]}
+					]
+				},
+				{
+					"name": "group6",
+					"parent": "group7",
+					"pivot": [0, 18, 0],
+					"cubes": [
+						{"origin": [-4, 18, -4], "size": [8, 6, 8], "uv": [0, 32]}
+					]
+				}
+			]
+		}
+	]
+}
