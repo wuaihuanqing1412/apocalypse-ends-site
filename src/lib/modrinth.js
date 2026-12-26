@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react'
 
-const PROJECT = 'apocalypse_end'
+const PROJECT = 'mythwoven'
 const API = `https://api.modrinth.com/v2/project/${PROJECT}`
 const VERSION_API = `https://api.modrinth.com/v2/project/${PROJECT}/version?limit=1`
-const CACHE_KEY = 'ae:modrinth:v1'
+const CACHE_KEY = 'mw:modrinth:v2'
 const TTL = 10 * 60 * 1000
 const MAX_CACHE = 20_000
 

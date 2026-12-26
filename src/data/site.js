@@ -1,13 +1,13 @@
 export const LINKS = {
-  modrinth: 'https://modrinth.com/mod/apocalypse_end',
+  modrinth: 'https://modrinth.com/mod/mythwoven',
   afdian: 'https://afdian.com/a/wuaihuanqing',
-  issues: 'https://modrinth.com/mod/apocalypse_end',
+  issues: 'https://modrinth.com/mod/mythwoven',
 }
 
 export const MOD_INFO = {
   name: { zh: '神话编织者', en: 'Mythwoven' },
   legacyName: { zh: '天启终焉', en: 'Apocalypse Ends' },
-  slug: 'apocalypse_end',
+  slug: 'mythwoven',
   author: { zh: 'huanqing1412', en: 'huanqing1412' },
   version: '1.0.0',
   downloads: 10146,
